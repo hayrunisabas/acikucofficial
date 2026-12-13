@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bize yaz | acikucofficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="marka" href="index.html"><img src="assets/logo.jpg" alt=""> acikucofficial</a>
+        <nav>
+            <a href="index.html">Ana sayfa</a>
+            <a href="hikayeler.html">Hikâyeler</a>
+            <a href="hikaye-oner.html" aria-current="page">Bize yaz</a>
+            <a href="https://www.youtube.com/channel/UC_LGt9EveJAyyvKVLrFXxag">YouTube ↗</a>
+        </nav>
+    </header>
+
+    <main class="ikili lila">
+        <section>
+            <h1>Bize yaz</h1>
+            <blockquote>“Tam o sırada Defne’nin telefonuna kendi numarasından bir mesaj geldi.”</blockquote>
+            <p>Sence mesajda ne yazıyordu? Hikâyeyi devam ettirebilir, yeni bir konu önerebilir veya bir bölüm hakkında yorum yazabilirsin.</p>
+            <p>Hikâyeni bize e-postayla ulaştırabilirsin.<br>
+                <a class="eposta" href="mailto:acikucofficial@gmail.com">acikucofficial@gmail.com</a>
+            </p>
+            <a href="hikayeler.html">← Hikâyelere dön</a>
+        </section>
+
+        <form autocomplete="off">
+            <h2>Örnek iletişim formu</h2>
+            <p>Form mesaj göndermez. Denemek için hayalî bilgiler kullanabilirsin.</p>
+            <label for="ad">Ad soyad</label>
+            <input type="text" id="ad" placeholder="Deniz Kaya">
+            <label for="eposta">E-posta adresi</label>
+            <input type="email" id="eposta" placeholder="deniz@example.com">
+            <label for="konu">Konu</label>
+            <select id="konu">
+                <option value="">Bir konu seç</option>
+                <option>Hikâye fikri</option>
+                <option>Bölüm yorumu</option>
+                <option>Öneri veya şikâyet</option>
+            </select>
+            <label for="mesaj">Ne yazmak istersin?</label>
+            <textarea id="mesaj" rows="4" maxlength="1200"></textarea>
+            <button class="dugme" type="reset">Temizle</button>
+        </form>
+    </main>
+
+    <footer>
+        <strong>Yeni bölümler pazartesi, çarşamba ve cuma günleri!</strong><br>
+        YouTube’da 18.00 · Instagram ve TikTok’ta 19.00
+    </footer>
+</body>
+</html>
